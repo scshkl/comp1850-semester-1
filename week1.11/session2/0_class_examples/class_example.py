@@ -14,9 +14,9 @@ rows = conn.execute(query, ("Thai",)).fetchall() # note the , which makes it int
 for (name,) in rows:
     print(name)
 
-update = "UPDATE orders SET status = ? WHERE order_id = ?;"
-conn.execute(update, ("delivered", 1050)) # the the ?s are filled in order
-conn.commit()
+# update = "UPDATE orders SET status = ? WHERE order_id = ?;"
+# conn.execute(update, ("preparing", 1050)) # the the ?s are filled in order
+# conn.commit()
 
 # we have to close our connection at the end! The main.py already does this for you.
 conn.close()
